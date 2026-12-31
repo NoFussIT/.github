@@ -15,5 +15,6 @@ IT fixes, automation, websites and web apps for South African businesses.</p>
 | Project | What it does |
 |---|---|
 | [**SD Card Health**](https://github.com/NoFussIT/sd_health) | Flipper Zero app: finds fake SD cards, shows space usage, finds broken apps and tests speed |
+| [**Activity Scanner**](https://github.com/NoFussIT/activity_scanner) | Flipper Zero app: live activity bars for Sub-GHz, Infrared, NFC and RFID, with watch mode, tracking with a compass and a list of your known signals |
 
 Need help with IT, automation or a website? Visit **[nofussit.co.za](https://nofussit.co.za)**.
