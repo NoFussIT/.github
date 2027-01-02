@@ -12,7 +12,7 @@ IT fixes, automation, websites and web apps for South African businesses.</p>
 
 ### Flipper Zero apps
 
-Free, open-source apps for the [Flipper Zero](https://flipperzero.one), built and tested on a real device. Each one has ready builds for official and Momentum firmware on its Releases page.
+Free, open-source apps for the [Flipper Zero](https://flipperzero.one), built and tested on a real device. Each one has ready-to-install builds for official and Momentum firmware.
 
 | App | What it does |
 |---|---|
